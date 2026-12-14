@@ -4,7 +4,7 @@ The prompts and Claude skills I publish on [hemrock.com/library](https://hemrock
 
 - `prompts/models/` has one prompt per Hemrock model. Each has your AI build that model in Excel or Google Sheets. `_formatting.md` holds the spreadsheet house rules that every model prompt includes.
 - `prompts/tasks/` has prompts for one job each: audit a model after AI edits it, check a cap table against the documents, and others.
-- `skills/<name>/SKILL.md` has one Claude skill per folder.
+- `skills/<name>/` has one Claude skill per folder: `SKILL.md`, plus a `references/` folder when the skill reads other files.
   - `lp-quarterly-letter`: drafts a fund's quarterly investor letter from Hemrock Portfolio.
   - `fund-reclose-vs-admin`: re-closes a fund in Hemrock Portfolio and reconciles it to the fund administrator.
 
