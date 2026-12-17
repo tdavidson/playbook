@@ -7,6 +7,7 @@ The prompts and Claude skills I publish on [hemrock.com/library](https://hemrock
 - `skills/<name>/` has one Claude skill per folder: `SKILL.md`, plus a `references/` folder when the skill reads other files.
   - `lp-quarterly-letter`: drafts a fund's quarterly investor letter from Hemrock Portfolio.
   - `fund-reclose-vs-admin`: re-closes a fund in Hemrock Portfolio and reconciles it to the fund administrator.
+  - `portfolio-company-valuation`: values a portfolio company at a quarter end with market multiples, a DCF and a calibration to the last round, and writes the valuation memo.
 
 ## Using a skill
 
