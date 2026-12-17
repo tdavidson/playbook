@@ -60,3 +60,14 @@ In each waterfall: liquidation preferences in order of seniority, participation 
 ## Range and sensitivities
 
 Show how the fund's value moves with the two inputs that matter most: usually the multiple and NTM revenue, or the discount rate and the terminal multiple. The range is the band those sensitivities produce for reasonable inputs. The proposed mark sits inside it.
+
+## When last quarter's support was one multiple
+
+Many funds start from a one-page rationale: ARR × a chosen multiple × the fund's ownership percentage, with the multiple taken from published survey ranges. Treat that as last quarter's method and carry its useful parts forward (the KPI, the source of each figure, the reasoning for where the company sits in the range), then close these gaps and say in the memo that the method was extended and why:
+
+- **A range, not a citation.** Survey and blog ranges are a cross-check. The multiple comes from named public comps priced at the quarter end, adjusted for the company's growth, margin, scale and retention against them, and private transactions where the person has them.
+- **Top of the range needs evidence.** Placing a company at the high end requires showing it beats the comps on the drivers that set the multiple (usually growth and profitability, often net retention). Fast growth alone rarely gets a private company the top public multiple, since a private, smaller, less liquid company usually trades below its public peers.
+- **The KPI's date.** The figure must be as of the quarter end, or the nearest figure known at that date. A board deck or update delivered after the quarter end can be used for a quarter-end figure only if it reports that date's actual; it can't bring in later results.
+- **Equity value × ownership is not the fund's value.** The multiple gives an enterprise value. Bridge it to equity value with quarter-end cash and debt, then allocate through the preference stack, since the fund's preferred shares and the common don't share pro rata (see the allocation section). State whether ownership is on issued or fully diluted shares.
+- **Calibrate it.** Check that the same method, at the last round's date and metrics, reproduces the round price. If it doesn't, the gap is part of the roll-forward.
+- **Show the range.** A single point with no sensitivity gives the auditor nothing to test.
